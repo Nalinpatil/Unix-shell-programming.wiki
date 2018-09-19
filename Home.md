@@ -87,4 +87,4 @@ OPTIONS
            Augment log lines with explanation texts from the message catalog. This will add explanatory help texts to log messages in the output where this is available. These short help texts will
            explain the context of an error or log event, possible solutions, as well as pointers to support forums, developer documentation, and any other relevant manuals. Note that help texts are
            not available for all messages, but only for selected ones. For more information on the message catalog, please refer to the Message Catalog Developer Documentation[4].
-
+![](https://github.com/Nalinpatil/Unix-shell-programming/blob/master/Screenshot%20from%202018-09-19%2011-23-29.png)
